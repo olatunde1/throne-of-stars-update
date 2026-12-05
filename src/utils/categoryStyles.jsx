@@ -23,7 +23,7 @@ export const CATEGORY_STYLES = {
   "Vegetables and Tubers": { icon: Carrot, bg: "bg-green-50", text: "text-green-600", ring: "ring-green-100" },
   "Sweet and Snacks": { icon: Cookie, bg: "bg-pink-50", text: "text-pink-600", ring: "ring-pink-100" },
   "Skin and Haircare": { icon: Droplet, bg: "bg-teal-50", text: "text-teal-600", ring: "ring-teal-100" },
-  "Oils and vinegar": { icon: Droplet, bg: "bg-lime-50", text: "text-lime-600", ring: "ring-lime-100" },
+  // "Oils and vinegar": { icon: Droplet, bg: "bg-lime-50", text: "text-lime-600", ring: "ring-lime-100" },
 };
 
 export const DEFAULT_CATEGORY_STYLE = {
